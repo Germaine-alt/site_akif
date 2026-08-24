@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FFF6E9">
+<title>Galerie AKIF Fast Food</title>
+<meta name="description" content="Photos d'AKIF Fast Food à Lomé : nos plats signature, l'intérieur du restaurant et l'ambiance du grill. Découvrez AKIF avant votre prochaine visite.">
+<link rel="canonical" href="https://www.akiffastfood.tg/galerie.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Galerie AKIF Fast Food Lomé">
+<meta property="og:description" content="L'ambiance AKIF en images : plats, restaurant et cuisine ouverte.">
+<meta property="og:image" content="image/logoR.png">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="image/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="header"></div>
+
+    <section class="hero grill-lines" style="padding:60px 0; --bg-img:url('image/accu2.jpg');">
+      <div class="container about-hero">
+        <div>
+          <span class="eyebrow">Notre galerie</span>
+          <h1>L'ambiance <span>AKIF</span></h1>
+          <p class="lead">De la cuisine ouverte à la salle, en passant par nos plats signature : quelques images pour découvrir AKIF avant votre prochaine visite.</p>
+        </div>
+      </div>
+    </section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="gallery-filters">
+      <button class="gallery-filter active" data-filter="tous">Tous</button>
+      <button class="gallery-filter" data-filter="plats">Plats</button>
+      <button class="gallery-filter" data-filter="restaurant">Restaurant</button>
+      <button class="gallery-filter" data-filter="ambiance">Ambiance</button>
+    </div>
+    <div class="gallery-carousel-wrap">
+      <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-item gallery-tall" data-cat="restaurant"><img src="image/gale1.jpeg" alt="Salle du restaurant AKIF"></div>
+        <div class="gallery-item gallery-wide" data-cat="plats"><img src="image/gale5.jpeg" alt="Plat signature AKIF"></div>
+        <div class="gallery-item" data-cat="plats"><img src="image/gale2.jpeg" alt="Détail décoration"></div>
+        <div class="gallery-item gallery-wide" data-cat="plats"><img src="image/glace.jpeg" alt="Façade du restaurant"></div>
+        <div class="gallery-item" data-cat="restaurant"><img src="image/gale3.jpeg" alt="Cuisine ouverte"></div>
+        <div class="gallery-item gallery-tall" data-cat="ambiance"><img src="image/accu.jpg" alt="Terrasse extérieure"></div>
+        <div class="gallery-item" data-cat="ambiance"><img src="image/gale4.jpeg" alt="Rooftop AKIF"></div>
+        <div class="gallery-item gallery-wide" data-cat="ambiance"><img src="image/gale1.jpeg" alt="Décoration murale"></div>
+      </div>
+      <div class="gallery-dots" id="galleryDots"></div>
+    </div>
+  </div>
+</section>
+
+<div id="all"></div>
+
+<div id="footer"></div>
+
+<script src="metier.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[build]
+  # Site statique : aucune compilation nécessaire.
+  publish = "."
+  command = ""
+
+# Ne jamais exposer le dossier des scripts internes (serveur local dev).
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# En-têtes de sécurité appliqués à tout le site.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# Les images ne changent pas souvent une fois publiées : cache long.
+[[headers]]
+  for = "/image/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# CSS et JS : cache modéré (le temps de repasser derrière en cas de mise à jour).
+[[headers]]
+  for = "/style.css"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/metier.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
