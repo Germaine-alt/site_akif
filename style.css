@@ -1210,6 +1210,13 @@
   background:var(--char-2);
 }
 
+.info-social-links a[aria-label="Facebook"]{
+  background: var(--fb, #1877F2);
+}
+.info-social-links a[aria-label="Facebook"]:hover{
+  background: var(--fb-dark, #145dbf);
+}
+
 .info-social-links a[aria-label="Instagram"]{
   background:radial-gradient(circle at 30% 110%,
     #fdf497 0%, #fdf497 5%,
